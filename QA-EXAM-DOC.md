@@ -1,0 +1,1 @@
+https://www.dropbox.com/s/gx78vmyqnsllobm/QA-Fiundamentals-Exam.docx?dl=0
